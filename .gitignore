@@ -1,0 +1,146 @@
+# =========================
+# General / OS / Editor
+# =========================
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Vim swap files, etc.
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# =========================
+# Node / React (frontend)
+# =========================
+# node modules and lock files you might not commit (keep lockfiles if you want deterministic installs)
+node_modules/
+# If you want to keep lockfiles, remove the next two lines; otherwise it's ok to ignore them.
+# package-lock.json
+# yarn.lock
+
+# build / dist outputs
+/dist
+/build
+/.parcel-cache
+/.next
+/.out
+/.nuxt
+/.turbo
+/.vercel
+/.cache
+/.vite
+
+# environment files
+.env
+.env.local
+.env.*.local
+
+# service worker precache
+precache-manifest*.js
+workbox-*.js
+
+# temporary
+*.tgz
+
+# =========================
+# Java / Spring Boot (backend)
+# =========================
+# Compiled class files
+*.class
+
+# Maven
+/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+/.gradle/
+/build/
+/gradle-app.setting
+gradle-app.setting
+gradle-wrapper.jar
+.gradle/
+/gradle/
+
+# IDE project files (already above but more java-specific)
+*.iml
+*.ipr
+*.iws
+
+# Spring Boot fat jars
+*.jar
+*.war
+*.ear
+
+# JRebel
+.rebel.xml
+
+# application runtime files
+/*.log
+hs_err_pid*
+replay_pid*
+dump.rdb
+
+# IntelliJ run configs (keep if you want to share)
+# .idea/runConfigurations/
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+**/Dockerfile.*.local
+*.local.env
+
+# =========================
+# Build artefacts / packages
+# =========================
+*.zip
+*.tar.gz
+*.rar
+
+# =========================
+# Test / Coverage
+# =========================
+/coverage
+/.nyc_output
+/junit_reports/
+test-output/
+*.lcov
+
+# =========================
+# Optional: monorepo folders
+# =========================
+# If you use a specific structure, you can also be explicit:
+# frontend/node_modules/
+# backend/target/
+# frontend/dist/
+# backend/build/
+
+# =========================
+# End
+# =========================
+greenbasket/src/main/resources/application.properties
